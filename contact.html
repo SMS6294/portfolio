@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - Sagar's Portfolio</title>
+
+    <style>
+
+        /* BASE STYLES */
+
+        body {
+            background-color: #E5E7EB;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #2D2D2D;
+        }
+
+        /* SIDEBAR */
+
+        .sidebar {
+            background-color: #5E5CE6;
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 40px;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border: 3px solid #ffffff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .sidebar h2 {
+            color: #ffffff;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+            letter-spacing: 1.5px;
+            text-align: center;
+            padding: 0 10px;
+        }
+
+        .sidebar a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 20px;
+            width: 100%;
+            text-align: center;
+            box-sizing: border-box;
+            transition: background 0.3s;
+        }
+
+        .sidebar a:hover {
+            background-color: #4B49B8;
+        }
+
+        /* MAIN CONTENT */
+
+        .main-content {
+            margin-left: 250px;
+            padding: 60px;
+            max-width: 1200px;
+        }
+
+        .page-header {
+            background-color: #ffffff;
+            padding: 40px 50px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .page-header h1 {
+            margin: 0;
+            color: #2D2D2D;
+            font-size: 2.5em;
+        }
+
+        .page-header span {
+            color: #5E5CE6;
+        }
+
+        /* CONTACT LAYOUT */
+
+        .contact-container {
+            display: flex;
+            gap: 40px;
+            align-items: stretch;
+            flex-wrap: wrap;
+        }
+
+        /* CONTACT CARD */
+
+        .contact-info-card {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            min-width: 300px;
+        }
+
+        .contact-info-card h2 {
+            color: #1a1a1a;
+            margin-top: 0;
+            border-bottom: 2px solid #5E5CE6;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+        }
+
+        .info-item h4 {
+            color: #7f8c8d;
+            margin: 0 0 5px 0;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-link {
+            color: #2D2D2D;
+            font-size: 1.1em;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+            word-break: break-word;
+        }
+
+        .info-link:hover {
+            color: #5E5CE6;
+        }
+
+        /* SOCIAL BUTTONS */
+
+        .social-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn-social {
+            padding: 12px 24px;
+            background-color: #2D2D2D;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.3s;
+            text-align: center;
+            flex: 1;
+        }
+
+        .btn-social:hover {
+            background-color: #5E5CE6;
+        }
+
+        /* IMAGE SECTION */
+
+        .contact-gallery {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-img {
+            width: 100%;
+            max-height: 650px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            object-fit: contain;
+            background-color: #ffffff;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 768px) {
+
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                padding-bottom: 20px;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .contact-info-card {
+                padding: 25px;
+            }
+
+            .social-buttons {
+                flex-direction: column;
+            }
+
+            .page-header {
+                padding: 25px;
+            }
+
+            .page-header h1 {
+                font-size: 2em;
+            }
+
+            .gallery-img {
+                max-height: 450px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <nav class="sidebar">
+
+        <div class="profile-pic">
+            <img src="images/Polish_20220727_080748154.jpg"
+                 alt="Sagar M Santhosh">
+        </div>
+
+        <h2>SAGAR M SANTHOSH</h2>
+
+        <a href="portfolio.html">HOME</a>
+        <a href="portfolio.html#about">ABOUT ME</a>
+        <a href="certifications.html">CERTIFICATIONS</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <div class="page-header">
+
+            <h1>Get In <span>Touch</span></h1>
+
+            <p style="color: #7f8c8d; font-weight: bold; margin-top: 10px;">
+                I am always open to discussing new projects,
+                creative ideas, collaborations, or opportunities.
+            </p>
+
+        </div>
+
+        <!-- CONTACT SECTION -->
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFO -->
+
+            <div class="contact-info-card">
+
+                <h2>Contact Info</h2>
+
+                <div class="info-item">
+
+                    <h4>Email</h4>
+
+                    <a href="mailto:sagarmsanthosh@gmail.com"
+                       class="info-link">
+
+                       sagarmsanthosh@gmail.com
+
+                    </a>
+
+                </div>
+
+                <div class="info-item">
+
+                    <h4>Phone</h4>
+
+                    <a href="tel:+918075683968"
+                       class="info-link">
+
+                       +91 80756 83968
+
+                    </a>
+
+                </div>
+
+                <div class="info-item">
+
+                    <h4>Location</h4>
+
+                    <p class="info-link"
+                       style="margin: 0; cursor: default;">
+
+                       Kaniyapuram, Kerala, India
+
+                    </p>
+
+                </div>
+
+                <!-- SOCIAL LINKS -->
+
+                <div class="social-buttons">
+
+                    <a href="https://www.linkedin.com/in/sagar-m-santhosh-007198298"
+                       target="_blank"
+                       class="btn-social">
+
+                       LinkedIn
+
+                    </a>
+
+                    <a href="https://github.com/SMS6294"
+                       target="_blank"
+                       class="btn-social"
+                       style="background-color: #1a1a1a;">
+
+                       GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE -->
+
+            <div class="contact-gallery">
+
+                <img src="images/IMG-20231221-WA0000.jpg"
+                     alt="Sagar"
+                     class="gallery-img">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

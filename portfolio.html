@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sagar's Portfolio</title>
+
+    <style>
+
+        /* BASE STYLES */
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body {
+            background-color: #E5E7EB;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #2D2D2D;
+        }
+
+        /* SIDEBAR */
+
+        .sidebar {
+            background-color: #5E5CE6;
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 40px;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border: 3px solid #ffffff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .sidebar h2 {
+            color: #ffffff;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+            letter-spacing: 1.5px;
+            text-align: center;
+            padding: 0 10px;
+        }
+
+        .sidebar a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 20px;
+            width: 100%;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .sidebar a:hover {
+            background-color: #4B49B8;
+        }
+
+        /* MAIN CONTENT */
+
+        .main-content {
+            margin-left: 250px;
+            padding: 60px;
+            max-width: 1000px;
+        }
+
+        /* HERO SECTION */
+
+        .hero-section {
+            background-color: #ffffff;
+            padding: 50px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .hero-section h1 {
+            font-size: 3.5em;
+            margin: 10px 0;
+            color: #2D2D2D;
+        }
+
+        .hero-section span {
+            color: #5E5CE6;
+        }
+
+        .role-tag {
+            background-color: #5E5CE6;
+            color: white;
+            display: inline-block;
+            padding: 7px 18px;
+            font-weight: bold;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 0.95rem;
+        }
+
+        /* ABOUT SECTION */
+
+        .about-section {
+            background-color: #ffffff;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .about-section h2 {
+            color: #1a1a1a;
+            border-bottom: 2px solid #5E5CE6;
+            padding-bottom: 10px;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .about-section p {
+            margin-bottom: 22px;
+            color: #4a4a4a;
+            font-size: 1.02rem;
+        }
+
+        .skills-title {
+            color: #1a1a1a;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        /* SKILLS */
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background-color: #E5E7EB;
+            color: #5E5CE6;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width:768px){
+
+            .sidebar{
+                position:relative;
+                width:100%;
+                height:auto;
+                padding-bottom:20px;
+            }
+
+            .main-content{
+                margin-left:0;
+                padding:20px;
+            }
+
+            .hero-section,
+            .about-section{
+                padding:30px 25px;
+            }
+
+            .hero-section h1{
+                font-size:2.5rem;
+            }
+
+            .skills-list{
+                gap:10px;
+            }
+
+            .skill-tag{
+                width:100%;
+                text-align:center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <nav class="sidebar">
+
+        <div class="profile-pic">
+            <img src="images/Polish_20220727_080748154.jpg"
+                 alt="Sagar M Santhosh">
+        </div>
+
+        <h2>SAGAR M SANTHOSH</h2>
+
+        <a href="portfolio.html">HOME</a>
+        <a href="#about">ABOUT ME</a>
+        <a href="certifications.html">CERTIFICATIONS</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- HERO -->
+
+        <div class="hero-section">
+
+            <p style="font-weight:bold;
+                      letter-spacing:2px;
+                      color:#7f8c8d;">
+
+                HI THERE!
+
+            </p>
+
+            <h1>I'M <span>SAGAR</span></h1>
+
+            <div class="role-tag">
+                ENGINEERING STUDENT | DEVELOPER | TECH RESEARCHER
+            </div>
+
+        </div>
+
+        <!-- ABOUT -->
+
+        <div id="about" class="about-section">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hi, I’m Sagar M Santhosh, a third-year Engineering student
+                at Marian Engineering College. I’m deeply passionate about
+                technology, innovation, and continuous self-improvement.
+            </p>
+
+            <p>
+                Most of the skills I’ve developed are self-taught through
+                dedication, curiosity, and hands-on learning. I enjoy
+                solving problems, building ideas into reality, and exploring
+                emerging technologies.
+            </p>
+
+            <p>
+                I have experience in Java programming, computer applications,
+                AI prompting, and UI prototyping using Figma. I have also
+                completed Java-focused courses from Okanagan College.
+            </p>
+
+            <p>
+                Alongside programming, I enjoy researching new technologies
+                and improving productivity through AI tools like ChatGPT
+                and Gemini.
+            </p>
+
+            <!-- SKILLS -->
+
+            <h3 class="skills-title">Core Skills</h3>
+
+            <div class="skills-list">
+
+                <div class="skill-tag">Java Programming</div>
+
+                <div class="skill-tag">AI Prompt Engineering</div>
+
+                <div class="skill-tag">Research & Problem Solving</div>
+
+                <div class="skill-tag">Figma & UI Prototyping</div>
+
+                <div class="skill-tag">Computer Applications</div>
+
+                <div class="skill-tag">Self-Learning & Adaptability</div>
+
+                <div class="skill-tag">Emerging Technologies</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

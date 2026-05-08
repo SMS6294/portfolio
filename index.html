@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sagar | Home</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background:#E5E7EB;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:30px;
+        }
+
+        .main-card{
+            width:1100px;
+            min-height:650px;
+            background:white;
+            display:flex;
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        /* LEFT SIDE */
+
+        .left-side{
+            width:45%;
+            background:white;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            padding:50px 40px;
+            text-align:center;
+        }
+
+        .left-side img{
+            width:240px;
+            height:240px;
+            object-fit:cover;
+            object-position:top;
+            border-radius:12px;
+            margin-bottom:35px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.12);
+        }
+
+        .left-side h1{
+            font-size:2.7rem;
+            color:#111;
+            margin-bottom:15px;
+            line-height:1.2;
+        }
+
+        .left-side p{
+            font-size:1.1rem;
+            color:#555;
+            margin-bottom:40px;
+            letter-spacing:1px;
+        }
+
+        .email-btn{
+            background:#1f1f1f;
+            color:white;
+            text-decoration:none;
+            padding:14px 40px;
+            border-radius:6px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .email-btn:hover{
+            background:black;
+            transform:translateY(-2px);
+        }
+
+        /* RIGHT SIDE */
+
+        .right-side{
+            width:55%;
+            background:#5E5CE6;
+            color:white;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            padding:70px;
+        }
+
+        .right-side h2{
+            font-size:3.8rem;
+            margin-bottom:30px;
+            line-height:1.1;
+        }
+
+        .right-side p{
+            font-size:1.15rem;
+            line-height:1.9;
+            max-width:600px;
+            margin-bottom:50px;
+        }
+
+        .readmore-btn{
+            width:fit-content;
+            background:#1f1f1f;
+            color:white;
+            text-decoration:none;
+            padding:16px 42px;
+            border-radius:6px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .readmore-btn:hover{
+            background:black;
+            transform:translateY(-2px);
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width:1000px){
+
+            body{
+                padding:15px;
+            }
+
+            .main-card{
+                flex-direction:column;
+                width:100%;
+                min-height:auto;
+            }
+
+            .left-side,
+            .right-side{
+                width:100%;
+            }
+
+            .left-side{
+                padding:40px 25px;
+            }
+
+            .right-side{
+                padding:50px 30px;
+            }
+
+            .left-side img{
+                width:200px;
+                height:200px;
+            }
+
+            .right-side h2{
+                font-size:2.7rem;
+            }
+
+            .left-side h1{
+                font-size:2rem;
+            }
+
+            .left-side p{
+                font-size:1rem;
+            }
+
+            .right-side p{
+                font-size:1.05rem;
+                line-height:1.8;
+            }
+
+            .email-btn,
+            .readmore-btn{
+                width:100%;
+                text-align:center;
+            }
+
+        }
+
+        /* EXTRA SMALL DEVICES */
+
+        @media(max-width:600px){
+
+            .left-side h1{
+                font-size:1.7rem;
+            }
+
+            .right-side h2{
+                font-size:2.2rem;
+            }
+
+            .right-side{
+                padding:40px 22px;
+            }
+
+            .left-side img{
+                width:170px;
+                height:170px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="main-card">
+
+        <!-- LEFT SECTION -->
+
+        <div class="left-side">
+
+            <img src="images/Polish_20220727_080748154.jpg"
+                 alt="Sagar">
+
+            <h1>SAGAR M SANTHOSH</h1>
+
+            <p>
+                ENGINEERING STUDENT | DEVELOPER | TECH RESEARCHER
+            </p>
+
+            <a href="mailto:sagarmsanthosh@gmail.com"
+               class="email-btn">
+
+               Email Me
+
+            </a>
+
+        </div>
+
+        <!-- RIGHT SECTION -->
+
+        <div class="right-side">
+
+            <h2>About Me</h2>
+
+            <p>
+                I’m passionate about technology, innovation,
+                and continuous self-improvement. Most of the
+                skills I’ve developed are self-taught through
+                dedication, curiosity, and hands-on learning.
+                I enjoy solving problems, building ideas into
+                reality, and exploring emerging technologies.
+            </p>
+
+            <a href="portfolio.html"
+               class="readmore-btn">
+
+               Read More
+
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
